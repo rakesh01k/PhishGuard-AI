@@ -1,0 +1,119 @@
+{
+  "dataset": "phishing_and_benign_websites.csv",
+  "rows": 35502,
+  "class_counts": {
+    "0": 18701,
+    "1": 16801
+  },
+  "split_method": "domain-group split (heuristic registrable domain; approximate PSL)",
+  "random_state": 42,
+  "test_metrics": {
+    "Dummy (most frequent)": {
+      "accuracy": 0.6116948378254911,
+      "precision_phishing": 0.0,
+      "recall_phishing": 0.0,
+      "f1_phishing": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.3883051621745089
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8048195523069895,
+      "precision_phishing": 0.8053448898519321,
+      "recall_phishing": 0.6558823529411765,
+      "f1_phishing": 0.7229696871454044,
+      "roc_auc": 0.8956037209506655,
+      "pr_auc": 0.8660427906258189
+    },
+    "KNN": {
+      "accuracy": 0.8209227957971676,
+      "precision_phishing": 0.7567264573991032,
+      "recall_phishing": 0.7941176470588235,
+      "f1_phishing": 0.7749712973593571,
+      "roc_auc": 0.877738490093573,
+      "pr_auc": 0.7731537386159467
+    },
+    "Decision Tree": {
+      "accuracy": 0.8221790772042028,
+      "precision_phishing": 0.7614184397163121,
+      "recall_phishing": 0.7894117647058824,
+      "f1_phishing": 0.7751624548736462,
+      "roc_auc": 0.8536925877520538,
+      "pr_auc": 0.7563634159616426
+    },
+    "Gaussian NB": {
+      "accuracy": 0.7947693010507081,
+      "precision_phishing": 0.9556566230812962,
+      "recall_phishing": 0.49441176470588233,
+      "f1_phishing": 0.6516766815274277,
+      "roc_auc": 0.8199050817115494,
+      "pr_auc": 0.7974131644668929
+    },
+    "Random Forest": {
+      "accuracy": 0.8551850159890361,
+      "precision_phishing": 0.799438202247191,
+      "recall_phishing": 0.8370588235294117,
+      "f1_phishing": 0.8178160919540229,
+      "roc_auc": 0.931197529982867,
+      "pr_auc": 0.9061707590151861
+    }
+  },
+  "validation_metrics": {
+    "Dummy (most frequent)": {
+      "accuracy": 0.4843962008141113,
+      "precision_phishing": 0.0,
+      "recall_phishing": 0.0,
+      "f1_phishing": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5156037991858887
+    },
+    "Logistic Regression": {
+      "accuracy": 0.7827340569877883,
+      "precision_phishing": 0.8678377248013384,
+      "recall_phishing": 0.6825657894736842,
+      "f1_phishing": 0.7641318357576874,
+      "roc_auc": 0.8688873493476339,
+      "pr_auc": 0.8941947537741866
+    },
+    "KNN": {
+      "accuracy": 0.8336160108548168,
+      "precision_phishing": 0.8507666098807496,
+      "recall_phishing": 0.8213815789473684,
+      "f1_phishing": 0.83581589958159,
+      "roc_auc": 0.8946378469150817,
+      "pr_auc": 0.8881292247870004
+    },
+    "Decision Tree": {
+      "accuracy": 0.7506784260515604,
+      "precision_phishing": 0.8227796052631579,
+      "recall_phishing": 0.6582236842105263,
+      "f1_phishing": 0.731359649122807,
+      "roc_auc": 0.7344221652476779,
+      "pr_auc": 0.8061258506593625
+    },
+    "Gaussian NB": {
+      "accuracy": 0.7632293080054274,
+      "precision_phishing": 0.9718714121699197,
+      "recall_phishing": 0.5569078947368421,
+      "f1_phishing": 0.7080719364282727,
+      "roc_auc": 0.8136619697220995,
+      "pr_auc": 0.8518522185474057
+    },
+    "Random Forest": {
+      "accuracy": 0.8612618724559024,
+      "precision_phishing": 0.8640235910878112,
+      "recall_phishing": 0.8674342105263158,
+      "f1_phishing": 0.8657255416940249,
+      "roc_auc": 0.9273847532434026,
+      "pr_auc": 0.9344401434174714
+    }
+  },
+  "selected_model": "Random Forest",
+  "selected_test_metrics": {
+    "accuracy": 0.8551850159890361,
+    "precision_phishing": 0.799438202247191,
+    "recall_phishing": 0.8370588235294117,
+    "f1_phishing": 0.8178160919540229,
+    "roc_auc": 0.931197529982867,
+    "pr_auc": 0.9061707590151861
+  }
+}
